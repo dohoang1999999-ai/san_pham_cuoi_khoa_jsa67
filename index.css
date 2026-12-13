@@ -1,0 +1,158 @@
+
+@import url("style.css");
+
+/* ===== TRANG CHỦ ===== */
+body {
+    background: #0b1120;
+    color: #f1f5f9;
+}
+
+/* ===== BANNER ===== */
+.hero {
+    background: #111827;
+    padding: 65px 25px;
+    text-align: center;
+    border-bottom: 1px solid #263449;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.hero button,
+.hero a {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.hero button:hover,
+.hero a:hover {
+    background: #1d4ed8;
+}
+
+/* ===== KHU VỰC PHIM ===== */
+.content {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 25px;
+}
+
+.content h2 {
+    font-size: 22px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #60a5fa;
+    border-left: 4px solid #2563eb;
+    padding-left: 12px;
+}
+
+/* ===== DANH SÁCH PHIM ===== */
+#popularMovies,
+#nowPlayingMovies,
+#topRatedMovies {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 15px 0 25px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+#popularMovies::-webkit-scrollbar,
+#nowPlayingMovies::-webkit-scrollbar,
+#topRatedMovies::-webkit-scrollbar {
+    display: none;
+}
+
+/* ===== THẺ PHIM ===== */
+.movie {
+    flex: 0 0 180px;
+    background: #111827;
+    border: 1px solid #263449;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.movie:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.movie img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie h3 {
+    font-size: 15px;
+    color: #f1f5f9;
+    margin: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.movie p {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 5px 10px 12px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #263449;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .content {
+        padding: 0 15px;
+    }
+
+    .content h2 {
+        font-size: 19px;
+    }
+
+    .movie {
+        flex: 0 0 140px;
+    }
+
+    .movie img {
+        height: 210px;
+    }
+
+    .movie h3 {
+        font-size: 14px;
+    }
+}

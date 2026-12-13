@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinemax - Trang chủ</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">CINEMAX</h2>
+        <nav>
+            <a href="./trangchu.html">Trang chủ</a>
+            <a href="./search.html">Tìm kiếm</a>
+            <a href="./detail.html">chi tiết</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div>
+            <h1>Thế giới phim tại Cinemax</h1>
+            <p>Khám phá những bộ phim hấp dẫn nhất.</p>
+            <a href="./search.html" class="btn">tìm kiếm phim</a>
+        </div>
+    </section>
+
+    <section class="content">
+        <h2>Phim phổ biến</h2>
+        <div class="movies" id="popularMovies"></div>
+
+        <h2>Phim đang chiếu</h2>
+        <div class="movies" id="nowPlayingMovies"></div>
+
+        <h2>Phim đánh giá cao</h2>
+        <div class="movies" id="topRatedMovies"></div>
+    </section>
+
+    <footer>cinema</footer>
+
+    <script src="../js/trangchu.js"></script>
+</body>
+
+<!-- CINEMAX AI CHATBOX -->
+<div id="chatbot">
+    <button id="chatToggle">💬</button>
+
+    <div id="chatWindow">
+        <div class="chat-header">
+            <span>🎬 Cinemax AI</span>
+            <button id="chatClose">✖</button>
+        </div>
+
+        <div id="chatMessages">
+            <div class="bot-message">
+                Xin chào! Tôi là Cinemax AI.
+                Bạn muốn tìm phim gì hôm nay?
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input id="chatInput" placeholder="Nhập tin nhắn...">
+            <button id="chatSend">➤</button>
+        </div>
+    </div>
+</div>
+
+<script src="../js/chatbox.js"></script>
+<link rel="stylesheet" href="../css/style.css">
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinemax - Chi tiết phim</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">CINEMAX</h2>
+        <nav>
+        </nav>
+    </header>
+
+    <section id="movieDetail" class="detail">
+        <p>Đang tải thông tin phim...</p>
+    </section>
+
+    <footer>CINEMAX - Thế giới phim trực tuyến</footer>
+
+    <script src="../js/detail.js"></script>
+</body>
+<div id="chatbot">
+    <button id="chatToggle">💬</button>
+
+    <div id="chatWindow">
+        <div class="chat-header">
+            🎬 Cinemax AI
+            <button id="chatClose">✖</button>
+        </div>
+
+        <div id="chatMessages">
+            <div class="bot-message">
+                Xin chào! Tôi là Cinemax AI.
+                Bạn muốn tìm phim gì hôm nay?
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input id="chatInput" placeholder="Nhập tin nhắn...">
+            <button id="chatSend">➤</button>
+        </div>
+    </div>
+</div>
+</html>
+<script src="../js/chatbox.js"></script>
